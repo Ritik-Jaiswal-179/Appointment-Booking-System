@@ -1,0 +1,44 @@
+# ── Compiled output ───────────────────────────────────────────
+build/
+out/
+*.class
+*.jar
+*.war
+
+# ── Gradle ────────────────────────────────────────────────────
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# ── Spring Boot / Application secrets ─────────────────────────
+application-local.yml
+application-prod.yml
+application-secrets.yml
+
+# ── IntelliJ IDEA ─────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ── Eclipse ───────────────────────────────────────────────────
+.classpath
+.project
+.settings/
+bin/
+
+# ── VS Code ───────────────────────────────────────────────────
+.vscode/
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Test reports ──────────────────────────────────────────────
+test-results/
+reports/
